@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+PyMySQL
+scikit-learn
+cryptography
+gunicorn
+psycopg[binary]
+numpy
+pandas
